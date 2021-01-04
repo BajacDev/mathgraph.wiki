@@ -8,6 +8,7 @@ SET045+1         FOF E THM 0.00      2      0      1      4      0      0      1
 ...
 ```
 N.B: The problems must be in FOF or CNF form, without equality and without arithmetic.
+
 Then, you can just copy the output and pipe it into the script, and it will download those problems :
 ```
 >>> clippaste | scripts/tptp-download
